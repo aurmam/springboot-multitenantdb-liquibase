@@ -1,0 +1,8 @@
+databaseChangeLog:
+    - include:
+        file: changelog/v0001-shedlock-table.yaml
+        relativeToChangelogFile: true
+    - include:
+        file: changelog/v0002-create-job-history-table.yaml
+        relativeToChangelogFile: true
+

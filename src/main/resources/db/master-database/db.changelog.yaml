@@ -1,0 +1,8 @@
+databaseChangeLog:
+    - include:
+        file: changelog/v0001-create-product-table.yaml
+        relativeToChangelogFile: true
+    - include:
+        file: changelog/v0002-create-posts-table.yaml
+        relativeToChangelogFile: true
+

@@ -1,0 +1,33 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-posts-table
+      author: aurmam
+      changes:
+        - createTable:
+            tableName: posts
+            columns:
+              - column:
+                  name: post_id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+
+              - column:
+                  name: post_title
+                  type: varchar(255)
+                  constraints:
+                    nullable: true
+
+              - column:
+                  name: post_content
+                  type: varchar(255)
+                  constraints:
+                    nullable: true
+
+              - column:
+                  name: post_uid
+                  type: bigint
+                  constraints:
+                    nullable: true
